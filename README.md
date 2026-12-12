@@ -25,3 +25,7 @@ python3 generate_image.py project_deliverable_3.py parse_tree.png
 ## Requirements
 - [antlr4](https://www.antlr.org/download.html)
 - [Graphviz](https://graphviz.org/download/) (Optional)
+
+## Demo
+https://github.com/user-attachments/assets/911e80a7-d373-40a1-a79b-154ca293d657
+
