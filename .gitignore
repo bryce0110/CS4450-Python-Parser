@@ -1,0 +1,11 @@
+/.antlr
+/PythonParser.interp
+/PythonParser.tokens
+/PythonParserLexer.interp
+/PythonParserLexer.py
+/PythonParserLexer.tokens
+/PythonParserListener.py
+/PythonParserParser.py
+/__pycache__
+/parse_tree.png
+/parse_tree.png.dot
