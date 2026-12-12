@@ -15,3 +15,13 @@ antlr4 -v 4.13.2 -Dlanguage=Python3 PythonParser.g4
 ```bash
 python3 parser.py project_deliberable_3.py
 ```
+
+- Generate an image of the parse tree using Graphviz
+
+```bash
+python3 generate_image.py project_deliverable_3.py parse_tree.png
+```
+
+## Requirements
+- [antlr4](https://www.antlr.org/download.html)
+- [Graphviz](https://graphviz.org/download/) (Optional)
